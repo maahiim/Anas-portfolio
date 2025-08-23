@@ -8,9 +8,9 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
   </head>
   <body>
-   <nav class="navbar navbar-expand-lg bg-danger">
+   <nav class="navbar navbar-expand-lg bg-info">
   <div class="container-fluid">
-    <a class="navbar-brand d-flex align-items-center fw-bold" href="#"> <img src="img/man.png" alt="Logo" class="logo me-2">Anas Chowdhury </a>
+    <a class="navbar-brand d-flex align-items-center fw-bold" href="#"> <img src="img/boy.png" alt="Logo" class="logo me-2">Anas Chowdhury </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -44,25 +44,189 @@
   
 </style>
 
-<section class="container d-flex justify-content-centure align-items-start" style="min-height:100vh;">
- <div  class="me-5">
+<section class="container d-flex justify-content-centure align-items-center" style=" height 150px;vh;">
+ <div class="me-5 text-center text-md-center">
 <h1>Anas Chowdhury</h1>
-<p> Digital Marketer</p>
+<p > Digital Marketer</p>
 <P>Web develper</P>
 <p>Graphics designer</p>
-<button class="btn btn-danger">Hire Me</button>
+<button class="btn btn-info">Hire Me</button>
  </div>
  <div>
 
- <img src="img/man.png" alt="profile" width="200">
+ <img src="img/1000019841-removebg-preview.jpg" alt="profile" width="200">
 
  </div>
 
-
 </section>
 
+<!-- Skills Section -->
+<section class="skills-section py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 bg-info">SKILLS</h2>
+    <div class="row justify-content-center">
+
+      <!-- Digital Marketing< -->
+      <div class="col-md-6 mb-4">
+        <label class="fw-bold">Digital Marketing</label>
+        <div class="progress">
+          <div class="progress-bar bg-danger" data-width="90%">0%</div>
+        </div>
+      </div>
+
+      <!-- Graphics Design-->
+      <div class="col-md-6 mb-4">
+        <label class="fw-bold">Graphics Design</label>
+        <div class="progress">
+          <div class="progress-bar bg-warning " data-width="80%">0%</div>
+        </div>
+      </div>
+
+      <!-- Webdevelopment -->
+      <div class="col-md-6 mb-4">
+        <label class="fw-bold">Webdevelopment</label>
+        <div class="progress">
+          <div class="progress-bar bg-black" data-width="65%">0%</div>
+        </div>
+      </div>
+
+      <!-- Over All -->
+      <div class="col-md-6 mb-4">
+        <label class="fw-bold">Over All</label>
+        <div class="progress">
+          <div class="progress-bar bg-primary" data-width="75%">0%</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Animation Script -->
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const progressBars = document.querySelectorAll(".progress-bar");
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const bar = entry.target;
+          const targetWidth = bar.getAttribute("data-width");
+          bar.style.width = targetWidth;
+          bar.textContent = targetWidth;
+          bar.style.transition = "width 2s ease";
+          observer.unobserve(bar);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    progressBars.forEach(bar => {
+      bar.style.width = "0%";
+      observer.observe(bar);
+    });
+  });
+</script>
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <h1 class="text-center fw-bold bg-info">Examples of My Works</h1>
+  </div>
+</section>
+
+<section>
+  <div id="carouselExampleIndicators" class="carousel slide custom-carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5" aria-label="Slide 6"></button>
+    </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/Screenshot_3.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/Untitled-1.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/Screenshot_9.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/Screenshot_27.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/book cover gig.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/content writing.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<style>
+  .custom-carousel {
+    max-width: 1080px;   
+    margin: 50px auto;  
+  }
+
+  .custom-carousel .carousel-item img {
+    height: 720px;      
+    object-fit: cover;  
+    border-radius: 12px;
+  }
+</style>
+
+</section>
+<div class="d-flex justify-content-center bg-info max-100px my 15px">
+  <h1><b>Contract Form :</b></h1>
+</div>
+
+
+<div class="container mt-5 bg-info bg-info p-5">
+  <form class="row g-3">
+    <div class="col-md-6">
+      <input type="text" class="form-control" placeholder="First name" aria-label="First name">
+    </div>
+    <div class="col-md-6">
+      <input type="text" class="form-control" placeholder="Last name" aria-label="Last name">
+    </div>
+
+    <div class="col-md-6">
+      <label for="inputEmail4" class="form-label">Email</label>
+      <input type="email" class="form-control" id="inputEmail4" placeholder="Enter your email">
+    </div>
+    <div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Comments</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+   
+    
+        </label>
+      </div>
+    <div class="col-12 text-center mt-4">
+  <button type="submit" class="btn btn-info px-5">Sign in</button>
+</div>
+
+
+  </form>
+</div>
+
+
+
+
+  
 
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
   </body>
-</html>
+</html> 
